@@ -1,0 +1,28 @@
+# Runtime dependencies (mirrors pyproject.toml). Pin exact versions in a lock file
+# (e.g. `pip-compile` / `uv pip compile`) before production deployment.
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pydantic-settings>=2.3
+sqlalchemy[asyncio]>=2.0.30
+asyncpg>=0.29
+alembic>=1.13
+faiss-cpu>=1.8
+bm25s>=0.2.6
+numpy>=1.26
+pdfplumber>=0.11
+beautifulsoup4>=4.12
+lxml>=5.2
+openpyxl>=3.1
+httpx>=0.27
+structlog>=24.1
+prometheus-client>=0.20
+openai>=1.40
+google-genai>=1.0
+python-multipart>=0.0.9
+pyyaml>=6.0
+python-dotenv>=1.0
+
+# ML models (bge-m3 embeddings, bge-reranker-v2-m3 cross-encoder)
+sentence-transformers>=3.0
+torch>=2.3

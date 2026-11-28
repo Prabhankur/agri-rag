@@ -1,0 +1,631 @@
+{
+  "_comment": "SEED lexicon of canonical agricultural entity names and aliases (English, Hindi/Devanagari, romanised Hindi, scientific names). It contains NAMES ONLY - no doses or recommendations. It must be reviewed and extended by agronomists before production use. Override with PATHS__LEXICON_FILE.",
+  "crops": {
+    "rice": [
+      "paddy",
+      "dhan",
+      "chawal",
+      "oryza sativa",
+      "धान",
+      "चावल"
+    ],
+    "wheat": [
+      "gehun",
+      "gehu",
+      "triticum aestivum",
+      "गेहूं",
+      "गेहूँ"
+    ],
+    "maize": [
+      "corn",
+      "makka",
+      "zea mays",
+      "मक्का"
+    ],
+    "sorghum": [
+      "jowar",
+      "sorghum bicolor",
+      "ज्वार"
+    ],
+    "pearl millet": [
+      "bajra",
+      "pennisetum glaucum",
+      "बाजरा"
+    ],
+    "finger millet": [
+      "ragi",
+      "mandua",
+      "eleusine coracana",
+      "रागी",
+      "मंडुआ"
+    ],
+    "barley": [
+      "jau",
+      "hordeum vulgare",
+      "जौ"
+    ],
+    "chickpea": [
+      "chana",
+      "bengal gram",
+      "cicer arietinum",
+      "चना"
+    ],
+    "pigeonpea": [
+      "pigeon pea",
+      "arhar",
+      "tur",
+      "toor",
+      "red gram",
+      "cajanus cajan",
+      "अरहर",
+      "तुअर"
+    ],
+    "green gram": [
+      "moong",
+      "mung bean",
+      "mungbean",
+      "vigna radiata",
+      "मूंग"
+    ],
+    "black gram": [
+      "urad",
+      "urd",
+      "vigna mungo",
+      "उड़द"
+    ],
+    "lentil": [
+      "masur",
+      "masoor",
+      "lens culinaris",
+      "मसूर"
+    ],
+    "rapeseed-mustard": [
+      "mustard",
+      "sarson",
+      "rapeseed",
+      "brassica juncea",
+      "सरसों"
+    ],
+    "groundnut": [
+      "peanut",
+      "moongphali",
+      "arachis hypogaea",
+      "मूंगफली"
+    ],
+    "soybean": [
+      "soyabean",
+      "glycine max",
+      "सोयाबीन"
+    ],
+    "sunflower": [
+      "helianthus annuus",
+      "सूरजमुखी"
+    ],
+    "sesame": [
+      "til",
+      "sesamum indicum",
+      "तिल"
+    ],
+    "cotton": [
+      "kapas",
+      "gossypium hirsutum",
+      "कपास"
+    ],
+    "sugarcane": [
+      "ganna",
+      "saccharum officinarum",
+      "गन्ना"
+    ],
+    "potato": [
+      "aloo",
+      "alu",
+      "solanum tuberosum",
+      "आलू"
+    ],
+    "tomato": [
+      "tamatar",
+      "solanum lycopersicum",
+      "टमाटर"
+    ],
+    "onion": [
+      "pyaz",
+      "pyaj",
+      "allium cepa",
+      "प्याज"
+    ],
+    "chilli": [
+      "chili",
+      "mirch",
+      "capsicum annuum",
+      "मिर्च"
+    ],
+    "brinjal": [
+      "eggplant",
+      "baingan",
+      "solanum melongena",
+      "बैंगन"
+    ],
+    "okra": [
+      "bhindi",
+      "lady's finger",
+      "abelmoschus esculentus",
+      "भिंडी"
+    ],
+    "cabbage": [
+      "patta gobhi",
+      "पत्तागोभी",
+      "पत्ता गोभी"
+    ],
+    "cauliflower": [
+      "phool gobhi",
+      "फूलगोभी",
+      "फूल गोभी"
+    ],
+    "banana": [
+      "kela",
+      "musa",
+      "केला"
+    ],
+    "mango": [
+      "aam",
+      "mangifera indica",
+      "आम"
+    ],
+    "coconut": [
+      "cocos nucifera",
+      "नारियल"
+    ],
+    "tea": [
+      "camellia sinensis",
+      "चाय"
+    ],
+    "coffee": [
+      "coffea",
+      "कॉफी"
+    ],
+    "turmeric": [
+      "haldi",
+      "curcuma longa",
+      "हल्दी"
+    ],
+    "ginger": [
+      "adrak",
+      "zingiber officinale",
+      "अदरक"
+    ],
+    "cumin": [
+      "jeera",
+      "cuminum cyminum",
+      "जीरा"
+    ]
+  },
+  "pests": {
+    "fall armyworm": [
+      "spodoptera frugiperda",
+      "फॉल आर्मीवर्म"
+    ],
+    "brown planthopper": [
+      "brown plant hopper",
+      "nilaparvata lugens",
+      "भूरा फुदका"
+    ],
+    "yellow stem borer": [
+      "scirpophaga incertulas"
+    ],
+    "stem borer": [
+      "तना छेदक"
+    ],
+    "leaf folder": [
+      "leaffolder",
+      "cnaphalocrocis medinalis",
+      "पत्ती लपेटक"
+    ],
+    "pink bollworm": [
+      "pectinophora gossypiella",
+      "गुलाबी सुंडी"
+    ],
+    "american bollworm": [
+      "helicoverpa armigera",
+      "gram pod borer",
+      "pod borer",
+      "फली छेदक"
+    ],
+    "whitefly": [
+      "white fly",
+      "bemisia tabaci",
+      "सफेद मक्खी"
+    ],
+    "aphid": [
+      "aphids",
+      "माहू",
+      "चेपा"
+    ],
+    "jassid": [
+      "jassids",
+      "leafhopper",
+      "leaf hopper",
+      "हरा फुदका"
+    ],
+    "thrips": [
+      "थ्रिप्स"
+    ],
+    "brinjal fruit and shoot borer": [
+      "fruit and shoot borer",
+      "leucinodes orbonalis"
+    ],
+    "termite": [
+      "termites",
+      "दीमक"
+    ],
+    "desert locust": [
+      "locust",
+      "schistocerca gregaria",
+      "टिड्डी"
+    ],
+    "mealybug": [
+      "mealy bug",
+      "मिलीबग"
+    ],
+    "mite": [
+      "mites",
+      "red spider mite",
+      "माइट"
+    ],
+    "white grub": [
+      "सफेद गिडार"
+    ]
+  },
+  "diseases": {
+    "rice blast": [
+      "blast",
+      "pyricularia oryzae",
+      "magnaporthe oryzae",
+      "ब्लास्ट",
+      "झोंका"
+    ],
+    "bacterial leaf blight": [
+      "bacterial blight",
+      "xanthomonas oryzae",
+      "जीवाणु झुलसा"
+    ],
+    "sheath blight": [
+      "rhizoctonia solani",
+      "शीथ ब्लाइट"
+    ],
+    "brown spot": [
+      "bipolaris oryzae",
+      "भूरा धब्बा"
+    ],
+    "yellow rust": [
+      "stripe rust",
+      "puccinia striiformis",
+      "पीला रतुआ"
+    ],
+    "brown rust": [
+      "leaf rust",
+      "puccinia triticina",
+      "भूरा रतुआ"
+    ],
+    "black rust": [
+      "stem rust",
+      "puccinia graminis",
+      "काला रतुआ"
+    ],
+    "late blight": [
+      "phytophthora infestans",
+      "पछेती झुलसा"
+    ],
+    "early blight": [
+      "alternaria solani",
+      "अगेती झुलसा"
+    ],
+    "powdery mildew": [
+      "चूर्णिल आसिता"
+    ],
+    "downy mildew": [
+      "मृदुरोमिल आसिता"
+    ],
+    "wilt": [
+      "fusarium wilt",
+      "उकठा",
+      "विल्ट"
+    ],
+    "damping off": [
+      "damping-off",
+      "आर्द्र गलन"
+    ],
+    "yellow mosaic": [
+      "yellow mosaic virus",
+      "पीला मोज़ेक",
+      "पीला मोजेक"
+    ],
+    "leaf curl": [
+      "leaf curl virus",
+      "पत्ती मोड़क",
+      "पर्ण कुंचन"
+    ],
+    "red rot": [
+      "colletotrichum falcatum",
+      "लाल सड़न"
+    ],
+    "karnal bunt": [
+      "tilletia indica",
+      "करनाल बंट"
+    ],
+    "loose smut": [
+      "ustilago",
+      "खुला कंडुआ"
+    ],
+    "white rust": [
+      "albugo candida",
+      "सफेद रतुआ"
+    ],
+    "alternaria blight": [
+      "alternaria leaf spot"
+    ],
+    "anthracnose": [
+      "एन्थ्रेक्नोज"
+    ],
+    "root rot": [
+      "जड़ सड़न"
+    ]
+  },
+  "pesticides": {
+    "imidacloprid": [],
+    "thiamethoxam": [],
+    "chlorantraniliprole": [],
+    "emamectin benzoate": [],
+    "lambda-cyhalothrin": [
+      "lambda cyhalothrin"
+    ],
+    "cypermethrin": [],
+    "chlorpyrifos": [],
+    "acephate": [],
+    "fipronil": [],
+    "spinosad": [],
+    "spinetoram": [],
+    "flubendiamide": [],
+    "buprofezin": [],
+    "pymetrozine": [],
+    "dimethoate": [],
+    "profenofos": [],
+    "quinalphos": [],
+    "malathion": [],
+    "mancozeb": [],
+    "carbendazim": [],
+    "tricyclazole": [],
+    "hexaconazole": [],
+    "propiconazole": [],
+    "tebuconazole": [],
+    "azoxystrobin": [],
+    "metalaxyl": [],
+    "copper oxychloride": [],
+    "validamycin": [],
+    "glyphosate": [],
+    "pendimethalin": [],
+    "2,4-d": [
+      "2,4-d amine",
+      "2,4 d"
+    ],
+    "atrazine": [],
+    "pretilachlor": [],
+    "bispyribac sodium": [
+      "bispyribac-sodium"
+    ],
+    "metsulfuron methyl": [
+      "metsulfuron-methyl"
+    ],
+    "clodinafop-propargyl": [
+      "clodinafop propargyl"
+    ],
+    "azadirachtin": [
+      "neem oil",
+      "neem based formulation"
+    ],
+    "trichoderma viride": [
+      "trichoderma"
+    ],
+    "pseudomonas fluorescens": [],
+    "beauveria bassiana": []
+  },
+  "fertilizers": {
+    "urea": [
+      "neem coated urea",
+      "यूरिया"
+    ],
+    "diammonium phosphate": [
+      "di-ammonium phosphate",
+      "डीएपी"
+    ],
+    "muriate of potash": [
+      "potassium chloride",
+      "पोटाश"
+    ],
+    "single super phosphate": [
+      "single superphosphate",
+      "सिंगल सुपर फॉस्फेट"
+    ],
+    "npk complex fertilizer": [
+      "npk",
+      "complex fertilizer"
+    ],
+    "zinc sulphate": [
+      "zinc sulfate",
+      "जिंक सल्फेट"
+    ],
+    "ammonium sulphate": [
+      "ammonium sulfate"
+    ],
+    "gypsum": [
+      "जिप्सम"
+    ],
+    "borax": [],
+    "ferrous sulphate": [
+      "ferrous sulfate"
+    ],
+    "farmyard manure": [
+      "fym",
+      "गोबर की खाद"
+    ],
+    "vermicompost": [
+      "केंचुआ खाद",
+      "वर्मीकम्पोस्ट"
+    ],
+    "rhizobium": [
+      "राइजोबियम"
+    ],
+    "azotobacter": [
+      "एजोटोबैक्टर"
+    ],
+    "phosphate solubilizing bacteria": [
+      "psb"
+    ]
+  },
+  "locations": {
+    "andhra pradesh": [
+      "आंध्र प्रदेश"
+    ],
+    "arunachal pradesh": [
+      "अरुणाचल प्रदेश"
+    ],
+    "assam": [
+      "असम"
+    ],
+    "bihar": [
+      "बिहार"
+    ],
+    "chhattisgarh": [
+      "छत्तीसगढ़"
+    ],
+    "goa": [
+      "गोवा"
+    ],
+    "gujarat": [
+      "गुजरात"
+    ],
+    "haryana": [
+      "हरियाणा"
+    ],
+    "himachal pradesh": [
+      "हिमाचल प्रदेश"
+    ],
+    "jharkhand": [
+      "झारखंड"
+    ],
+    "karnataka": [
+      "कर्नाटक"
+    ],
+    "kerala": [
+      "केरल"
+    ],
+    "madhya pradesh": [
+      "मध्य प्रदेश"
+    ],
+    "maharashtra": [
+      "महाराष्ट्र"
+    ],
+    "manipur": [
+      "मणिपुर"
+    ],
+    "meghalaya": [
+      "मेघालय"
+    ],
+    "mizoram": [
+      "मिजोरम"
+    ],
+    "nagaland": [
+      "नागालैंड"
+    ],
+    "odisha": [
+      "orissa",
+      "ओडिशा"
+    ],
+    "punjab": [
+      "पंजाब"
+    ],
+    "rajasthan": [
+      "राजस्थान"
+    ],
+    "sikkim": [
+      "सिक्किम"
+    ],
+    "tamil nadu": [
+      "तमिलनाडु"
+    ],
+    "telangana": [
+      "तेलंगाना"
+    ],
+    "tripura": [
+      "त्रिपुरा"
+    ],
+    "uttar pradesh": [
+      "उत्तर प्रदेश"
+    ],
+    "uttarakhand": [
+      "उत्तराखंड"
+    ],
+    "west bengal": [
+      "पश्चिम बंगाल"
+    ],
+    "andaman and nicobar islands": [
+      "andaman & nicobar"
+    ],
+    "chandigarh": [
+      "चंडीगढ़"
+    ],
+    "dadra and nagar haveli and daman and diu": [],
+    "delhi": [
+      "nct of delhi",
+      "दिल्ली"
+    ],
+    "jammu and kashmir": [
+      "jammu & kashmir",
+      "जम्मू और कश्मीर"
+    ],
+    "ladakh": [
+      "लद्दाख"
+    ],
+    "lakshadweep": [],
+    "puducherry": [
+      "pondicherry"
+    ]
+  },
+  "seasons": {
+    "kharif": [
+      "monsoon season",
+      "खरीफ"
+    ],
+    "rabi": [
+      "winter season",
+      "रबी"
+    ],
+    "zaid": [
+      "zayed",
+      "summer season",
+      "जायद"
+    ]
+  },
+  "case_sensitive_aliases": {
+    "locations": {
+      "UP": "uttar pradesh",
+      "MP": "madhya pradesh",
+      "HP": "himachal pradesh",
+      "J&K": "jammu and kashmir",
+      "AP": "andhra pradesh"
+    },
+    "pests": {
+      "FAW": "fall armyworm",
+      "BPH": "brown planthopper",
+      "YSB": "yellow stem borer"
+    },
+    "diseases": {
+      "BLB": "bacterial leaf blight"
+    },
+    "fertilizers": {
+      "DAP": "diammonium phosphate",
+      "MOP": "muriate of potash",
+      "SSP": "single super phosphate",
+      "NPK": "npk complex fertilizer"
+    }
+  }
+}

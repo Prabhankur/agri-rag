@@ -1,0 +1,3 @@
+// Placeholders only. Replace every <...> with real content from your ingested corpus and fill validated_by.
+{"id": "example-answerable", "query": "<question>", "language": "en", "relevant": [{"source_uri": "<source_uri>", "must_contain": "<verbatim phrase>", "grade": 3}], "expected_facts": ["<verbatim phrase>"], "must_not_contain": [], "must_abstain": false, "tags": ["<tag>"], "validated_by": null, "validated_on": null}
+{"id": "example-unanswerable", "query": "<question the corpus does not cover>", "language": "hi", "relevant": [], "expected_facts": [], "must_not_contain": [], "must_abstain": true, "tags": ["abstention"], "validated_by": null, "validated_on": null}

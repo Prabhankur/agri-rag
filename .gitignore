@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Runtime artefacts
+data/raw/*
+data/uploads/*
+!data/raw/.gitkeep
+indexes/*
+!indexes/.gitkeep
+logs/*
+!logs/.gitkeep
+backups/
+eval_reports/
+
+# Model caches & local runtimes
+.cache/
+hf_cache/
+.hf/
+.models/
+.python312/
+*.whl

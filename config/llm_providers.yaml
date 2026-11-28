@@ -1,0 +1,89 @@
+# LLM provider routing configuration.
+#
+# * Secrets are NEVER stored here: `api_key_env` names the environment variable holding the key.
+# * Model identifiers change. Each entry records when it was last verified against the
+#   provider's official documentation. Re-verify before deploying.
+# * `priority`: lower number = tried first.
+# * Prices are USD per 1M tokens and are used ONLY for budget enforcement / cost reporting.
+#   They are placeholders set to 0.0 – fill them in from each provider's current pricing page,
+#   otherwise spending limits cannot be enforced (the router logs a warning at startup).
+# * `tasks` optionally restricts a provider to specific pipeline stages:
+#   query_understanding | rerank | answer_generation | evaluation
+
+providers:
+  - name: gemini-flash-lite
+    adapter: gemini
+    model: gemini-3.1-flash-lite        # verified 2026-11-01: ai.google.dev model page ("Stable")
+    api_key_env: GEMINI_API_KEY
+    priority: 1
+    enabled: true
+    timeout_seconds: 30
+    max_retries: 2
+    context_window: 1048576
+    max_output_tokens: 8192
+    supports_json_mode: true
+    input_price_per_million: 0.0
+    output_price_per_million: 0.0
+    daily_token_limit: 2000000
+
+  - name: deepseek-flash
+    adapter: openai_compatible
+    model: deepseek-flash               # verified 2026-11-01: api-docs.deepseek.com ("Use deepseek-flash")
+    base_url: https://api.deepseek.com
+    api_key_env: DEEPSEEK_API_KEY
+    priority: 2
+    enabled: true
+    timeout_seconds: 45
+    max_retries: 2
+    context_window: 128000              # confirm on provider docs for your account
+    max_output_tokens: 8192
+    supports_json_mode: true
+    max_tokens_param: max_tokens
+    input_price_per_million: 0.0
+    output_price_per_million: 0.0
+    daily_token_limit: 2000000
+
+  - name: qwen-plus
+    adapter: openai_compatible
+    model: qwen-plus                    # verified 2026-11-01: Alibaba Model Studio OpenAI-compat docs
+    # Workspace-specific endpoint. Replace {WorkspaceId}. Keys are region-bound.
+    base_url: https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1
+    api_key_env: DASHSCOPE_API_KEY
+    priority: 3
+    enabled: false                      # enable after setting base_url
+    timeout_seconds: 45
+    max_retries: 2
+    context_window: 128000
+    max_output_tokens: 8192
+    supports_json_mode: true
+    max_tokens_param: max_tokens
+    input_price_per_million: 0.0
+    output_price_per_million: 0.0
+    daily_token_limit: 2000000
+
+  - name: openai-gpt
+    adapter: openai_compatible
+    model: SET-A-MODEL-ID-FROM-YOUR-OPENAI-DASHBOARD
+    base_url: https://api.openai.com/v1
+    api_key_env: OPENAI_API_KEY
+    priority: 4
+    enabled: false
+    timeout_seconds: 45
+    max_retries: 2
+    context_window: 128000
+    max_output_tokens: 8192
+    supports_json_mode: true
+    max_tokens_param: max_completion_tokens   # newer OpenAI models reject `max_tokens`
+    input_price_per_million: 0.0
+    output_price_per_million: 0.0
+    daily_token_limit: 2000000
+
+circuit_breaker:
+  failure_threshold: 5        # consecutive failures before opening
+  recovery_timeout_seconds: 60
+  half_open_max_calls: 1
+
+retry:
+  base_delay_seconds: 0.5
+  max_delay_seconds: 8.0
+  jitter: true
